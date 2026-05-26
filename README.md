@@ -7,26 +7,26 @@ Users can explore trending movies, search for their favorite films, switch betwe
 
 # ✨ Features
 
-* 🔍 Search movies instantly
-* 🎞️ Browse trending and popular movies
-* 🌐 Multi-language support
-* 🎨 Dark / Light theme toggle
-* 📱 Fully responsive design
-* ⚡ Fast and modern UI
-* 🔄 Dynamic movie data fetching
-* 🎬 Detailed movie pages
+- 🔍 Search movies instantly
+- 🎞️ Browse trending and popular movies
+- 🌐 Multi-language support
+- 🎨 Dark / Light theme toggle
+- 📱 Fully responsive design
+- ⚡ Fast and modern UI
+- 🔄 Dynamic movie data fetching
+- 🎬 Detailed movie pages
 
 ---
 
 # 🛠️ Technologies Used
 
-* ⚛️ React
-* ⚡ Vite
-* 🎨 Tailwind CSS
-* 🌐 i18next (Localization)
-* 🔄 Axios
-* 🎬 TMDB API
-* 🧭 React Router DOM
+- ⚛️ React
+- ⚡ Vite
+- 🎨 Tailwind CSS
+- 🌐 i18next (Localization)
+- 🔄 Axios
+- 🎬 TMDB API
+- 🧭 React Router DOM
 
 ---
 
@@ -34,21 +34,31 @@ Users can explore trending movies, search for their favorite films, switch betwe
 
 ## Home Page
 
-<img width="100%" alt="Home Page" src="https://via.placeholder.com/1200x650.png?text=Home+Page+Screenshot" />
+<img width="100%" alt="Home Page" src="/public/screens/screen-1.PNG" />
 
 ---
 
 ## Movie Details Page
 
-<img width="100%" alt="Movie Details" src="https://via.placeholder.com/1200x650.png?text=Movie+Details+Screenshot" />
+<img width="100%" alt="Movie Details" src="/public/screens/screen-4.PNG" />
 
 ---
 
-## Theme & Language Switching
+## Actors
 
-<img width="100%" alt="Theme and Language" src="https://via.placeholder.com/1200x650.png?text=Theme+%26+Language+Settings" />
+<img width="100%" alt="Actor" src="/public/screens/screen-4.PNG" />
 
-> Replace these placeholder images with your real project screenshots.
+---
+
+## Movies
+
+<img width="100%" alt="Movies" src="/public/screens/screen-6.PNG" />
+
+---
+
+## Search
+
+<img width="100%" alt="Search" src="/public/screens//screen-3.PNG"/>
 
 ---
 
@@ -90,8 +100,8 @@ The application supports multiple languages and allows users to switch languages
 
 Users can switch between:
 
-* 🌞 Light Mode
-* 🌙 Dark Mode
+- 🌞 Light Mode
+- 🌙 Dark Mode
 
 The selected theme is stored for a better user experience.
 
@@ -101,33 +111,19 @@ The selected theme is stored for a better user experience.
 
 The application is optimized for:
 
-* Desktop
-* Tablet
-* Mobile devices
+- Desktop
+- Tablet
+- Mobile devices
 
 ---
 
 # 📌 Future Improvements
 
-* ❤️ Favorite movies system
-* 👤 User authentication
-* 🎥 Trailer support
-* ⭐ Movie ratings & reviews
-* 📺 TV Shows section
-
----
-
-# 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome.
-
-Feel free to fork this project and submit a pull request.
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
+- ❤️ Favorite movies system
+- 👤 User authentication
+- 🎥 Trailer support
+- ⭐ Movie ratings & reviews
+- 📺 TV Shows section
 
 ---
 
