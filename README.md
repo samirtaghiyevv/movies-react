@@ -1,73 +1,138 @@
-# React + TypeScript + Vite
+# 🎬 Movies React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive movie discovery web application built with React.
+Users can explore trending movies, search for their favorite films, switch between multiple languages, and customize the interface using dark/light themes.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# ✨ Features
 
-## React Compiler
+* 🔍 Search movies instantly
+* 🎞️ Browse trending and popular movies
+* 🌐 Multi-language support
+* 🎨 Dark / Light theme toggle
+* 📱 Fully responsive design
+* ⚡ Fast and modern UI
+* 🔄 Dynamic movie data fetching
+* 🎬 Detailed movie pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# 🛠️ Technologies Used
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* ⚛️ React
+* ⚡ Vite
+* 🎨 Tailwind CSS
+* 🌐 i18next (Localization)
+* 🔄 Axios
+* 🎬 TMDB API
+* 🧭 React Router DOM
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# 📸 Screenshots
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Home Page
+
+<img width="100%" alt="Home Page" src="https://via.placeholder.com/1200x650.png?text=Home+Page+Screenshot" />
+
+---
+
+## Movie Details Page
+
+<img width="100%" alt="Movie Details" src="https://via.placeholder.com/1200x650.png?text=Movie+Details+Screenshot" />
+
+---
+
+## Theme & Language Switching
+
+<img width="100%" alt="Theme and Language" src="https://via.placeholder.com/1200x650.png?text=Theme+%26+Language+Settings" />
+
+> Replace these placeholder images with your real project screenshots.
+
+---
+
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/samirtaghiyevv/movies-react.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Go to the project folder:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+cd movies-react
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+# 🌍 Localization
+
+The application supports multiple languages and allows users to switch languages dynamically from the interface.
+
+---
+
+# 🎨 Theme Support
+
+Users can switch between:
+
+* 🌞 Light Mode
+* 🌙 Dark Mode
+
+The selected theme is stored for a better user experience.
+
+---
+
+# 📱 Responsive Design
+
+The application is optimized for:
+
+* Desktop
+* Tablet
+* Mobile devices
+
+---
+
+# 📌 Future Improvements
+
+* ❤️ Favorite movies system
+* 👤 User authentication
+* 🎥 Trailer support
+* ⭐ Movie ratings & reviews
+* 📺 TV Shows section
+
+---
+
+# 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+Feel free to fork this project and submit a pull request.
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+Developed by **Samir Tagiyev**
+
+GitHub: [https://github.com/samirtaghiyevv](https://github.com/samirtaghiyevv)
