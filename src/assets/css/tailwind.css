@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Jolly+Lodger&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.scroll-none::-webkit-scrollbar {
+  display: none;
+}
+
+@theme {
+  --font-primary: "Nunito", sans-serif;
+  --font-logo: "Jolly Lodger", system-ui;
+
+  --color-primary: #4f39f6;
+
+  /* ----> Light Mode <----*/
+  --color-light-background: #e2e8f0;
+  --color-light-secondary: #cad5e2;
+  --color-light-text: #90a1b9;
+
+  /* ----> Dark Mode <----*/
+  --color-dark-background: #020618;
+  --color-dark-secondary: #0f172b;
+  --color-dark-text: #314158;
+}
